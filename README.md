@@ -1,4 +1,4 @@
-# text_app
+# scroll_tracker
 
 A new Flutter project.
 
